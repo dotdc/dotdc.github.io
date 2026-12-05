@@ -12,6 +12,13 @@
       "description": "Group all non-major updates touching the same file into a single PR (majors stay separate)",
       "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
       "groupName": "{{packageFile}} (non-major)"
+    },
+    {
+      "description": "Group all non-major GitHub Actions/workflow updates into a single PR; majors get one PR per component",
+      "matchFileNames": [".github/workflows/**", ".github/actions/**"],
+      "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
+      "groupName": "github-actions (non-major)",
+      "groupSlug": "github-actions-non-major"
     }
   ],
   "customManagers": [
