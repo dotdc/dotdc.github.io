@@ -39,10 +39,10 @@ jobs:
     env:
       # Doc: https://github.com/gohugoio/hugo/releases
       # renovate: datasource=github-releases depName=gohugoio/hugo extractVersion=^v(?<version>.+)$
-      HUGO_VERSION: 0.171.0
+      HUGO_VERSION: 0.172.1
       # Doc: https://github.com/sass/dart-sass/releases
       # renovate: datasource=github-releases depName=sass/dart-sass
-      DART_SASS_VERSION: 1.108.2
+      DART_SASS_VERSION: 1.109.0
     steps:
       - name: Checkout ${{ github.repository }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
