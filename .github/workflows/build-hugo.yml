@@ -42,7 +42,7 @@ jobs:
       HUGO_VERSION: 0.172.4
       # Doc: https://github.com/sass/dart-sass/releases
       # renovate: datasource=github-releases depName=sass/dart-sass
-      DART_SASS_VERSION: 1.109.0
+      DART_SASS_VERSION: 2.3.0
     steps:
       - name: Checkout ${{ github.repository }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
